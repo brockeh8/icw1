@@ -47,7 +47,7 @@ p {
 }
     
 /* Selects ONLY the 5th paragraph element */
-p:nth-child(5) {
+p:nth-of-type(5) {
     background: revert;
     box-shadow: revert;
     padding: revert;
